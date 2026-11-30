@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-11-28",
-    "days": 80
+    "to": "2026-11-29",
+    "days": 81
   },
-  "generatedAt": "2026-11-29T10:54:46.245183+09:00",
+  "generatedAt": "2026-11-30T11:31:07.023776+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3273,
+    "articles": 3274,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -660,6 +660,14 @@
     },
     {
       "date": "2026-11-28",
+      "articles": 1,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-11-29",
       "articles": 1,
       "watchdog_rate": null,
       "cheerleader_rate": null,
@@ -7007,9 +7015,9 @@
     },
     {
       "outlet": "오마이뉴스",
-      "articles": 15,
+      "articles": 16,
       "classified": 0,
-      "activeDays": 12,
+      "activeDays": 13,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -7101,6 +7109,13 @@
         },
         {
           "date": "2026-10-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-11-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
