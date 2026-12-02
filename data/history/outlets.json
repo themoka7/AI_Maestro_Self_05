@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-11-30",
-    "days": 82
+    "to": "2026-12-02",
+    "days": 83
   },
-  "generatedAt": "2026-12-01T18:45:38.422719+09:00",
+  "generatedAt": "2026-12-03T01:37:19.926562+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3281,
+    "articles": 3290,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -681,6 +681,14 @@
       "cheerleader_rate": null,
       "neutral_rate": null,
       "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "articles": 9,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
     }
   ],
   "outlets": [
@@ -1126,9 +1134,9 @@
     },
     {
       "outlet": "netongs.com",
-      "articles": 239,
+      "articles": 240,
       "classified": 0,
-      "activeDays": 58,
+      "activeDays": 59,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -1542,6 +1550,13 @@
         },
         {
           "date": "2026-11-30",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -3138,9 +3153,9 @@
     },
     {
       "outlet": "gukjenews.com",
-      "articles": 30,
+      "articles": 31,
       "classified": 0,
-      "activeDays": 23,
+      "activeDays": 24,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3313,6 +3328,13 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 20
@@ -3471,9 +3493,9 @@
     },
     {
       "outlet": "newsworker.co.kr",
-      "articles": 115,
+      "articles": 116,
       "classified": 0,
-      "activeDays": 53,
+      "activeDays": 54,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3856,15 +3878,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 23
     },
     {
       "outlet": "polinews.co.kr",
-      "articles": 27,
+      "articles": 28,
       "classified": 0,
-      "activeDays": 22,
+      "activeDays": 23,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4030,6 +4059,13 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 24
@@ -4174,9 +4210,9 @@
     },
     {
       "outlet": "srtimes.kr",
-      "articles": 54,
+      "articles": 55,
       "classified": 0,
-      "activeDays": 31,
+      "activeDays": 32,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4405,15 +4441,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 27
     },
     {
       "outlet": "thepowernews.co.kr",
-      "articles": 17,
+      "articles": 18,
       "classified": 0,
-      "activeDays": 13,
+      "activeDays": 14,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4512,6 +4555,13 @@
         },
         {
           "date": "2026-11-24",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -8434,9 +8484,9 @@
     },
     {
       "outlet": "jeollailbo.com",
-      "articles": 12,
+      "articles": 13,
       "classified": 0,
-      "activeDays": 11,
+      "activeDays": 12,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -8521,6 +8571,13 @@
         },
         {
           "date": "2026-11-18",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-02",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -22073,6 +22130,60 @@
       "series": [
         {
           "date": "2026-11-27",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "4th.kr",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "paxetv.com",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-02",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
