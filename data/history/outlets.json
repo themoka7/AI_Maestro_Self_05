@@ -9,7 +9,7 @@
     "to": "2026-12-03",
     "days": 84
   },
-  "generatedAt": "2026-12-04T05:54:29.290079+09:00",
+  "generatedAt": "2026-12-04T19:33:16.626417+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3295,
+    "articles": 3296,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -692,7 +692,7 @@
     },
     {
       "date": "2026-12-03",
-      "articles": 5,
+      "articles": 6,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -8173,9 +8173,9 @@
     },
     {
       "outlet": "enewstoday.co.kr",
-      "articles": 16,
+      "articles": 17,
       "classified": 0,
-      "activeDays": 11,
+      "activeDays": 12,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -8260,6 +8260,13 @@
         },
         {
           "date": "2026-11-19",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-03",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,

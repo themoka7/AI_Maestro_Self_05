@@ -5,16 +5,16 @@
     "description": "공식 보도자료를 기준점으로, 각 언론사 보도가 그로부터 얼마나 떨어져 있는지 측정"
   },
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T20:54:29.136117+00:00",
+  "generatedAt": "2026-12-04T10:33:16.495328+00:00",
   "totals": {
-    "articles": 5,
+    "articles": 6,
     "watchdog_rate": null,
     "cheerleader_rate": null,
     "neutral_rate": null,
     "duplication_rate": 0.0
   },
   "totalsUniqueOnly": {
-    "articles": 5,
+    "articles": 6,
     "watchdog_rate": null,
     "cheerleader_rate": null,
     "neutral_rate": null,
@@ -26,6 +26,22 @@
     "min_articles": 5
   },
   "outlets": [
+    {
+      "outlet": "enewstoday.co.kr",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    },
     {
       "outlet": "etoday.co.kr",
       "articles": 1,
@@ -128,6 +144,25 @@
       "pressRelease": null
     },
     {
+      "id": "2c6eb0e6232fb4bd",
+      "title": "여수 시, 섬박람회 전시 물품 129종 재사용···자원 낭비 줄인다",
+      "url": "http://enewstoday.co.kr/news/articleView.html?idxno=2500381",
+      "outlet": "enewstoday.co.kr",
+      "publishedAt": "2026-12-03T15:33:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    },
+    {
       "id": "46b20d5ebde55f01",
       "title": "[ 여수 소식] 섬박람회 전시 장비·시설 공공 재활용",
       "url": "https://yna.co.kr/view/AKR20261203166000054?input=1195m",
@@ -206,7 +241,7 @@
   ],
   "coverage": {
     "failed": 1,
-    "ok": 5
+    "ok": 6
   },
   "goldenLabeled": 0,
   "excerptOnly": true,
