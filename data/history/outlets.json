@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-04",
-    "days": 85
+    "to": "2026-12-06",
+    "days": 86
   },
-  "generatedAt": "2026-12-05T11:47:44.601139+09:00",
+  "generatedAt": "2026-12-07T11:18:26.916849+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3304,
+    "articles": 3307,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -701,6 +701,14 @@
     {
       "date": "2026-12-04",
       "articles": 8,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "articles": 3,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -4247,9 +4255,9 @@
     },
     {
       "outlet": "srtimes.kr",
-      "articles": 55,
+      "articles": 56,
       "classified": 0,
-      "activeDays": 32,
+      "activeDays": 33,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4481,6 +4489,13 @@
         },
         {
           "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-06",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -7869,9 +7884,9 @@
     },
     {
       "outlet": "asiatoday.co.kr",
-      "articles": 21,
+      "articles": 22,
       "classified": 0,
-      "activeDays": 16,
+      "activeDays": 17,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -7991,6 +8006,13 @@
         },
         {
           "date": "2026-11-09",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-06",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -9986,9 +10008,9 @@
     },
     {
       "outlet": "여수MBC",
-      "articles": 116,
+      "articles": 117,
       "classified": 0,
-      "activeDays": 50,
+      "activeDays": 51,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10347,6 +10369,13 @@
         {
           "date": "2026-12-04",
           "articles": 2,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-06",
+          "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
