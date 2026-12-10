@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-08",
-    "days": 88
+    "to": "2026-12-09",
+    "days": 89
   },
-  "generatedAt": "2026-12-09T14:21:42.294486+09:00",
+  "generatedAt": "2026-12-10T18:16:19.966440+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3320,
+    "articles": 3326,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -725,6 +725,14 @@
     {
       "date": "2026-12-08",
       "articles": 4,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-09",
+      "articles": 6,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -5378,9 +5386,9 @@
     },
     {
       "outlet": "노컷뉴스",
-      "articles": 76,
+      "articles": 77,
       "classified": 0,
-      "activeDays": 46,
+      "activeDays": 47,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -5710,6 +5718,13 @@
         },
         {
           "date": "2026-12-03",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -10498,9 +10513,9 @@
     },
     {
       "outlet": "이데일리",
-      "articles": 32,
+      "articles": 33,
       "classified": 0,
-      "activeDays": 27,
+      "activeDays": 28,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10697,6 +10712,13 @@
         },
         {
           "date": "2026-10-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -14502,9 +14524,9 @@
     },
     {
       "outlet": "shinailbo.co.kr",
-      "articles": 23,
+      "articles": 24,
       "classified": 0,
-      "activeDays": 19,
+      "activeDays": 20,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -14645,6 +14667,13 @@
         },
         {
           "date": "2026-11-19",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -15341,9 +15370,9 @@
     },
     {
       "outlet": "dailian.co.kr",
-      "articles": 11,
+      "articles": 12,
       "classified": 0,
-      "activeDays": 9,
+      "activeDays": 10,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -15414,6 +15443,13 @@
         },
         {
           "date": "2026-10-20",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -21470,9 +21506,9 @@
     },
     {
       "outlet": "sportsworldi.com",
-      "articles": 1,
+      "articles": 2,
       "classified": 0,
-      "activeDays": 1,
+      "activeDays": 2,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -21487,6 +21523,13 @@
       "series": [
         {
           "date": "2026-10-22",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -22467,6 +22510,33 @@
       "series": [
         {
           "date": "2026-12-07",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "idaegu.com",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-09",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
