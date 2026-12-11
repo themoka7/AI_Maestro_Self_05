@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-09",
-    "days": 89
+    "to": "2026-12-10",
+    "days": 90
   },
-  "generatedAt": "2026-12-10T18:16:19.966440+09:00",
+  "generatedAt": "2026-12-11T19:49:36.333568+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3326,
+    "articles": 3328,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -733,6 +733,14 @@
     {
       "date": "2026-12-09",
       "articles": 6,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-10",
+      "articles": 2,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -13927,9 +13935,9 @@
     },
     {
       "outlet": "광주드림",
-      "articles": 30,
+      "articles": 31,
       "classified": 0,
-      "activeDays": 19,
+      "activeDays": 20,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -14070,6 +14078,13 @@
         },
         {
           "date": "2026-11-18",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-10",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -18225,9 +18240,9 @@
     },
     {
       "outlet": "pennmike.com",
-      "articles": 3,
+      "articles": 4,
       "classified": 0,
-      "activeDays": 3,
+      "activeDays": 4,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -18256,6 +18271,13 @@
         },
         {
           "date": "2026-10-14",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-10",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,

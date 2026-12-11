@@ -1,0 +1,109 @@
+{
+  "event": {
+    "id": "yeosu-island-expo-2026",
+    "name": "2026 여수세계섬박람회",
+    "description": "공식 보도자료를 기준점으로, 각 언론사 보도가 그로부터 얼마나 떨어져 있는지 측정"
+  },
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T10:49:36.225697+00:00",
+  "totals": {
+    "articles": 2,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "totalsUniqueOnly": {
+    "articles": 2,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "params": {
+    "duplication_threshold": 0.7,
+    "prior_weight": 10.0,
+    "min_articles": 5
+  },
+  "outlets": [
+    {
+      "outlet": "pennmike.com",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    },
+    {
+      "outlet": "광주드림",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    }
+  ],
+  "articles": [
+    {
+      "id": "77c0d93a1865dd04",
+      "title": "섬 ·바다·숲 잇는 전남 관광...'하루 더 머무는 남도'로",
+      "url": "http://gjdream.com/news/articleView.html?idxno=675034",
+      "outlet": "광주드림",
+      "publishedAt": "2026-12-10T10:14:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    },
+    {
+      "id": "bafbd773c0d3fa16",
+      "title": "오전엔 '우주강국', 오후엔 삭발...민형배 시장의 긴 하루",
+      "url": "https://pennmike.com/news/articleView.html?idxno=134053",
+      "outlet": "pennmike.com",
+      "publishedAt": "2026-12-10T18:26:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    }
+  ],
+  "coverage": {
+    "failed": 2,
+    "ok": 2
+  },
+  "goldenLabeled": 0,
+  "excerptOnly": true,
+  "demo": false
+}
