@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-10",
-    "days": 90
+    "to": "2026-12-11",
+    "days": 91
   },
-  "generatedAt": "2026-12-11T19:49:36.333568+09:00",
+  "generatedAt": "2026-12-12T19:54:33.522190+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3328,
+    "articles": 3333,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -741,6 +741,14 @@
     {
       "date": "2026-12-10",
       "articles": 2,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "articles": 5,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -3591,9 +3599,9 @@
     },
     {
       "outlet": "newsworker.co.kr",
-      "articles": 116,
+      "articles": 117,
       "classified": 0,
-      "activeDays": 54,
+      "activeDays": 55,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3979,6 +3987,13 @@
         },
         {
           "date": "2026-12-02",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-11",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -12827,9 +12842,9 @@
     },
     {
       "outlet": "mtn.co.kr",
-      "articles": 12,
+      "articles": 13,
       "classified": 0,
-      "activeDays": 11,
+      "activeDays": 12,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -12914,6 +12929,13 @@
         },
         {
           "date": "2026-11-05",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-11",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -14817,9 +14839,9 @@
     },
     {
       "outlet": "thefairnews.co.kr",
-      "articles": 26,
+      "articles": 27,
       "classified": 0,
-      "activeDays": 25,
+      "activeDays": 26,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -15002,6 +15024,13 @@
         },
         {
           "date": "2026-12-04",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-11",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -21128,9 +21157,9 @@
     },
     {
       "outlet": "traveltimes.co.kr",
-      "articles": 2,
+      "articles": 3,
       "classified": 0,
-      "activeDays": 2,
+      "activeDays": 3,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -21152,6 +21181,13 @@
         },
         {
           "date": "2026-10-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-11",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -21562,9 +21598,9 @@
     },
     {
       "outlet": "unn.net",
-      "articles": 2,
+      "articles": 3,
       "classified": 0,
-      "activeDays": 2,
+      "activeDays": 3,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -21586,6 +21622,13 @@
         },
         {
           "date": "2026-12-07",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-11",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
