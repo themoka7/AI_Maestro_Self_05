@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-11",
-    "days": 91
+    "to": "2026-12-13",
+    "days": 92
   },
-  "generatedAt": "2026-12-12T19:54:33.522190+09:00",
+  "generatedAt": "2026-12-14T18:23:19.084844+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3333,
+    "articles": 3337,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -749,6 +749,14 @@
     {
       "date": "2026-12-11",
       "articles": 5,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "articles": 4,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -4330,9 +4338,9 @@
     },
     {
       "outlet": "srtimes.kr",
-      "articles": 56,
+      "articles": 57,
       "classified": 0,
-      "activeDays": 33,
+      "activeDays": 34,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4571,6 +4579,13 @@
         },
         {
           "date": "2026-12-06",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-13",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -5758,9 +5773,9 @@
     },
     {
       "outlet": "뉴시스",
-      "articles": 131,
+      "articles": 132,
       "classified": 0,
-      "activeDays": 47,
+      "activeDays": 48,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -6098,6 +6113,13 @@
         {
           "date": "2026-11-24",
           "articles": 2,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-13",
+          "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -10536,9 +10558,9 @@
     },
     {
       "outlet": "이데일리",
-      "articles": 33,
+      "articles": 34,
       "classified": 0,
-      "activeDays": 28,
+      "activeDays": 29,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10742,6 +10764,13 @@
         },
         {
           "date": "2026-12-09",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-13",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -22602,6 +22631,33 @@
       "series": [
         {
           "date": "2026-12-09",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "newstomato.com",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-13",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
