@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-16",
-    "days": 94
+    "to": "2026-12-17",
+    "days": 95
   },
-  "generatedAt": "2026-12-17T10:44:05.086620+09:00",
+  "generatedAt": "2026-12-18T09:16:23.791369+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3361,
+    "articles": 3366,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -773,6 +773,14 @@
     {
       "date": "2026-12-16",
       "articles": 19,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "articles": 5,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -10205,9 +10213,9 @@
     },
     {
       "outlet": "여수MBC",
-      "articles": 118,
+      "articles": 120,
       "classified": 0,
-      "activeDays": 52,
+      "activeDays": 53,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10580,6 +10588,13 @@
         {
           "date": "2026-12-16",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-17",
+          "articles": 2,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -14857,9 +14872,9 @@
     },
     {
       "outlet": "tf.co.kr",
-      "articles": 15,
+      "articles": 17,
       "classified": 0,
-      "activeDays": 14,
+      "activeDays": 15,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -14966,6 +14981,13 @@
         {
           "date": "2026-11-20",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-17",
+          "articles": 2,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -22888,6 +22910,33 @@
       "series": [
         {
           "date": "2026-12-16",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "moneystorm.kr",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-17",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
