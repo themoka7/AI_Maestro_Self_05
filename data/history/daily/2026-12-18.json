@@ -1,0 +1,143 @@
+{
+  "event": {
+    "id": "yeosu-island-expo-2026",
+    "name": "2026 여수세계섬박람회",
+    "description": "공식 보도자료를 기준점으로, 각 언론사 보도가 그로부터 얼마나 떨어져 있는지 측정"
+  },
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T00:08:49.338493+00:00",
+  "totals": {
+    "articles": 3,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "totalsUniqueOnly": {
+    "articles": 3,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "params": {
+    "duplication_threshold": 0.7,
+    "prior_weight": 10.0,
+    "min_articles": 5
+  },
+  "outlets": [
+    {
+      "outlet": "gukjenews.com",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    },
+    {
+      "outlet": "서울신문",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    },
+    {
+      "outlet": "프레시안",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    }
+  ],
+  "articles": [
+    {
+      "id": "8339dc9e1b5a215b",
+      "title": "[기고] 산업화의 기적을 넘어 기후 리더십 대한민국으로",
+      "url": "https://seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/18/20261218025003?wlog_tag3=naver",
+      "outlet": "서울신문",
+      "publishedAt": "2026-12-18T05:06:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    },
+    {
+      "id": "13cb3c59d60cd83b",
+      "title": "여수 시의회, 너도 나도 '5분 발언' 경쟁...\"효과 반감\" 비판의 목소리",
+      "url": "https://pressian.com/pages/articles/2026121714273099834",
+      "outlet": "프레시안",
+      "publishedAt": "2026-12-18T06:00:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    },
+    {
+      "id": "95db13a1cf762dfb",
+      "title": "전남광주특별시민회 이성백 39대 회장 취임...양광용 이임",
+      "url": "https://gukjenews.com/news/articleView.html?idxno=3786407",
+      "outlet": "gukjenews.com",
+      "publishedAt": "2026-12-18T15:50:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    }
+  ],
+  "coverage": {
+    "ok": 3
+  },
+  "goldenLabeled": 0,
+  "excerptOnly": true,
+  "demo": false
+}

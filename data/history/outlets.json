@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-17",
-    "days": 95
+    "to": "2026-12-18",
+    "days": 96
   },
-  "generatedAt": "2026-12-18T09:16:23.791369+09:00",
+  "generatedAt": "2026-12-19T09:08:49.439038+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3366,
+    "articles": 3369,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -781,6 +781,14 @@
     {
       "date": "2026-12-17",
       "articles": 5,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "articles": 3,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -3291,9 +3299,9 @@
     },
     {
       "outlet": "gukjenews.com",
-      "articles": 32,
+      "articles": 33,
       "classified": 0,
-      "activeDays": 25,
+      "activeDays": 26,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3476,6 +3484,13 @@
         },
         {
           "date": "2026-12-07",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-18",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -6501,9 +6516,9 @@
     },
     {
       "outlet": "서울신문",
-      "articles": 60,
+      "articles": 61,
       "classified": 0,
-      "activeDays": 37,
+      "activeDays": 38,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -6770,6 +6785,13 @@
         },
         {
           "date": "2026-12-04",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-18",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -11062,9 +11084,9 @@
     },
     {
       "outlet": "프레시안",
-      "articles": 29,
+      "articles": 30,
       "classified": 0,
-      "activeDays": 26,
+      "activeDays": 27,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -11254,6 +11276,13 @@
         },
         {
           "date": "2026-11-24",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-18",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
