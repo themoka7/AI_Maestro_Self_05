@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-20",
-    "days": 97
+    "to": "2026-12-21",
+    "days": 98
   },
-  "generatedAt": "2026-12-21T09:15:01.553341+09:00",
+  "generatedAt": "2026-12-22T11:34:50.392226+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3374,
+    "articles": 3380,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -797,6 +797,14 @@
     {
       "date": "2026-12-20",
       "articles": 5,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "articles": 6,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -5513,9 +5521,9 @@
     },
     {
       "outlet": "노컷뉴스",
-      "articles": 77,
+      "articles": 78,
       "classified": 0,
-      "activeDays": 47,
+      "activeDays": 48,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -5852,6 +5860,13 @@
         },
         {
           "date": "2026-12-09",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-21",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -9460,9 +9475,9 @@
     },
     {
       "outlet": "newswhoplus.com",
-      "articles": 14,
+      "articles": 16,
       "classified": 0,
-      "activeDays": 12,
+      "activeDays": 13,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -9555,6 +9570,13 @@
         {
           "date": "2026-11-10",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-21",
+          "articles": 2,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -11752,9 +11774,9 @@
     },
     {
       "outlet": "aflnews.co.kr",
-      "articles": 9,
+      "articles": 10,
       "classified": 0,
-      "activeDays": 8,
+      "activeDays": 9,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -11818,6 +11840,13 @@
         },
         {
           "date": "2026-12-07",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-21",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -15948,9 +15977,9 @@
     },
     {
       "outlet": "mpmbc.co.kr",
-      "articles": 9,
+      "articles": 10,
       "classified": 0,
-      "activeDays": 8,
+      "activeDays": 9,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -16014,6 +16043,13 @@
         },
         {
           "date": "2026-11-23",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-21",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -23009,6 +23045,33 @@
       "series": [
         {
           "date": "2026-12-17",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "job-post.co.kr",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-21",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
