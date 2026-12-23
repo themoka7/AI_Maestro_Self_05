@@ -1,0 +1,108 @@
+{
+  "event": {
+    "id": "yeosu-island-expo-2026",
+    "name": "2026 여수세계섬박람회",
+    "description": "공식 보도자료를 기준점으로, 각 언론사 보도가 그로부터 얼마나 떨어져 있는지 측정"
+  },
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T01:05:32.496943+00:00",
+  "totals": {
+    "articles": 2,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "totalsUniqueOnly": {
+    "articles": 2,
+    "watchdog_rate": null,
+    "cheerleader_rate": null,
+    "neutral_rate": null,
+    "duplication_rate": 0.0
+  },
+  "params": {
+    "duplication_threshold": 0.7,
+    "prior_weight": 10.0,
+    "min_articles": 5
+  },
+  "outlets": [
+    {
+      "outlet": "노컷뉴스",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    },
+    {
+      "outlet": "오마이뉴스",
+      "articles": 1,
+      "classified": 0,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "rank": null
+    }
+  ],
+  "articles": [
+    {
+      "id": "2338897d2089966c",
+      "title": "비엔날레 책임 공방...뒤늦게 입 연 사회문화수석",
+      "url": "https://nocutnews.co.kr/news/6625492",
+      "outlet": "노컷뉴스",
+      "publishedAt": "2026-12-22T13:30:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    },
+    {
+      "id": "37754b57e9adada5",
+      "title": "\"청년과 중소기업이 일할 수 있는 장 마련해 달라\"",
+      "url": "https://ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296354&CMPT_CD=P0010",
+      "outlet": "오마이뉴스",
+      "publishedAt": "2026-12-22T13:51:00+09:00",
+      "category": null,
+      "score": null,
+      "confidence": null,
+      "rationale": "",
+      "flaggedIssues": [],
+      "duplication": 0.0,
+      "isDuplicated": false,
+      "docScore": 0.0,
+      "copiedSentenceRatio": 0.0,
+      "isCanonical": true,
+      "syndicationSpread": 1,
+      "pressRelease": null
+    }
+  ],
+  "coverage": {
+    "ok": 2
+  },
+  "goldenLabeled": 0,
+  "excerptOnly": true,
+  "demo": false
+}

@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-21",
-    "days": 98
+    "to": "2026-12-22",
+    "days": 99
   },
-  "generatedAt": "2026-12-22T11:34:50.392226+09:00",
+  "generatedAt": "2026-12-23T10:05:32.622861+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3380,
+    "articles": 3382,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -805,6 +805,14 @@
     {
       "date": "2026-12-21",
       "articles": 6,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "articles": 2,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -5521,9 +5529,9 @@
     },
     {
       "outlet": "노컷뉴스",
-      "articles": 78,
+      "articles": 79,
       "classified": 0,
-      "activeDays": 48,
+      "activeDays": 49,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -5867,6 +5875,13 @@
         },
         {
           "date": "2026-12-21",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-22",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -7438,9 +7453,9 @@
     },
     {
       "outlet": "오마이뉴스",
-      "articles": 17,
+      "articles": 18,
       "classified": 0,
-      "activeDays": 14,
+      "activeDays": 15,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -7546,6 +7561,13 @@
         },
         {
           "date": "2026-12-15",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-22",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
