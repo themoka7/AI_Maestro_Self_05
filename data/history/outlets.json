@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-23",
-    "days": 100
+    "to": "2026-12-24",
+    "days": 101
   },
-  "generatedAt": "2026-12-24T10:12:56.173876+09:00",
+  "generatedAt": "2026-12-25T10:06:44.724578+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3394,
+    "articles": 3395,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -821,6 +821,14 @@
     {
       "date": "2026-12-23",
       "articles": 12,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-24",
+      "articles": 1,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -10818,9 +10826,9 @@
     },
     {
       "outlet": "이데일리",
-      "articles": 34,
+      "articles": 35,
       "classified": 0,
-      "activeDays": 29,
+      "activeDays": 30,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -11031,6 +11039,13 @@
         },
         {
           "date": "2026-12-13",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-24",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
