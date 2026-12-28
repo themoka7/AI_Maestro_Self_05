@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-26",
-    "days": 103
+    "to": "2026-12-27",
+    "days": 104
   },
-  "generatedAt": "2026-12-27T09:24:38.511200+09:00",
+  "generatedAt": "2026-12-28T09:40:50.259112+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3399,
+    "articles": 3400,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -844,6 +844,14 @@
     },
     {
       "date": "2026-12-26",
+      "articles": 1,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-27",
       "articles": 1,
       "watchdog_rate": null,
       "cheerleader_rate": null,
@@ -9571,9 +9579,9 @@
     },
     {
       "outlet": "newswhoplus.com",
-      "articles": 16,
+      "articles": 17,
       "classified": 0,
-      "activeDays": 13,
+      "activeDays": 14,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -9673,6 +9681,13 @@
         {
           "date": "2026-12-21",
           "articles": 2,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-27",
+          "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
