@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-28",
-    "days": 105
+    "to": "2026-12-29",
+    "days": 106
   },
-  "generatedAt": "2026-12-29T12:32:35.364808+09:00",
+  "generatedAt": "2026-12-30T10:47:26.295224+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3409,
+    "articles": 3415,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -861,6 +861,14 @@
     {
       "date": "2026-12-28",
       "articles": 9,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "articles": 6,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -2238,9 +2246,9 @@
     },
     {
       "outlet": "KBS",
-      "articles": 54,
+      "articles": 55,
       "classified": 0,
-      "activeDays": 28,
+      "activeDays": 29,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -2444,6 +2452,13 @@
         },
         {
           "date": "2026-12-28",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -3427,9 +3442,9 @@
     },
     {
       "outlet": "gukjenews.com",
-      "articles": 33,
+      "articles": 34,
       "classified": 0,
-      "activeDays": 26,
+      "activeDays": 27,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3623,15 +3638,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 20
     },
     {
       "outlet": "kjdaily.com",
-      "articles": 8,
+      "articles": 9,
       "classified": 0,
-      "activeDays": 6,
+      "activeDays": 7,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3681,6 +3703,13 @@
         },
         {
           "date": "2026-10-18",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -4526,9 +4555,9 @@
     },
     {
       "outlet": "srtimes.kr",
-      "articles": 58,
+      "articles": 59,
       "classified": 0,
-      "activeDays": 35,
+      "activeDays": 36,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4781,6 +4810,13 @@
         },
         {
           "date": "2026-12-20",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -13414,9 +13450,9 @@
     },
     {
       "outlet": "newscj.com",
-      "articles": 21,
+      "articles": 22,
       "classified": 0,
-      "activeDays": 16,
+      "activeDays": 17,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -13536,6 +13572,13 @@
         },
         {
           "date": "2026-11-09",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -17412,9 +17455,9 @@
     },
     {
       "outlet": "cbci.co.kr",
-      "articles": 11,
+      "articles": 12,
       "classified": 0,
-      "activeDays": 10,
+      "activeDays": 11,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -17492,6 +17535,13 @@
         },
         {
           "date": "2026-11-30",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-29",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
