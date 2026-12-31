@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-29",
-    "days": 106
+    "to": "2026-12-30",
+    "days": 107
   },
-  "generatedAt": "2026-12-30T10:47:26.295224+09:00",
+  "generatedAt": "2026-12-31T10:34:00.655627+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3415,
+    "articles": 3438,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -869,6 +869,14 @@
     {
       "date": "2026-12-29",
       "articles": 6,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "articles": 23,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -1779,9 +1787,9 @@
     },
     {
       "outlet": "전남일보",
-      "articles": 103,
+      "articles": 104,
       "classified": 0,
-      "activeDays": 53,
+      "activeDays": 54,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -2160,6 +2168,13 @@
         },
         {
           "date": "2026-12-28",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -2552,9 +2567,9 @@
     },
     {
       "outlet": "breaknews.com",
-      "articles": 104,
+      "articles": 105,
       "classified": 0,
-      "activeDays": 46,
+      "activeDays": 47,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -2884,6 +2899,13 @@
         },
         {
           "date": "2026-12-23",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -3310,9 +3332,9 @@
     },
     {
       "outlet": "getnews.co.kr",
-      "articles": 16,
+      "articles": 18,
       "classified": 0,
-      "activeDays": 16,
+      "activeDays": 17,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3433,6 +3455,13 @@
         {
           "date": "2026-11-09",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 2,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -3651,9 +3680,9 @@
     },
     {
       "outlet": "kjdaily.com",
-      "articles": 9,
+      "articles": 10,
       "classified": 0,
-      "activeDays": 7,
+      "activeDays": 8,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -3710,6 +3739,13 @@
         },
         {
           "date": "2026-12-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -3810,9 +3846,9 @@
     },
     {
       "outlet": "newsworker.co.kr",
-      "articles": 118,
+      "articles": 119,
       "classified": 0,
-      "activeDays": 56,
+      "activeDays": 57,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -4212,6 +4248,13 @@
         },
         {
           "date": "2026-12-23",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -5669,9 +5712,9 @@
     },
     {
       "outlet": "노컷뉴스",
-      "articles": 79,
+      "articles": 81,
       "classified": 0,
-      "activeDays": 49,
+      "activeDays": 50,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -6026,15 +6069,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 2,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 33
     },
     {
       "outlet": "뉴시스",
-      "articles": 135,
+      "articles": 136,
       "classified": 0,
-      "activeDays": 50,
+      "activeDays": 51,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -6393,6 +6443,13 @@
         {
           "date": "2026-12-23",
           "articles": 2,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -7300,9 +7357,9 @@
     },
     {
       "outlet": "연합뉴스",
-      "articles": 87,
+      "articles": 89,
       "classified": 0,
-      "activeDays": 41,
+      "activeDays": 42,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -7598,6 +7655,13 @@
         {
           "date": "2026-12-28",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 2,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -9122,9 +9186,9 @@
     },
     {
       "outlet": "lghellovision.net",
-      "articles": 36,
+      "articles": 37,
       "classified": 0,
-      "activeDays": 27,
+      "activeDays": 28,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -9325,6 +9389,13 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 52
@@ -9512,9 +9583,9 @@
     },
     {
       "outlet": "newsfreezone.co.kr",
-      "articles": 21,
+      "articles": 22,
       "classified": 0,
-      "activeDays": 18,
+      "activeDays": 19,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -9652,15 +9723,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 54
     },
     {
       "outlet": "newswhoplus.com",
-      "articles": 17,
+      "articles": 18,
       "classified": 0,
-      "activeDays": 14,
+      "activeDays": 15,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -9766,6 +9844,13 @@
         },
         {
           "date": "2026-12-27",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -10552,9 +10637,9 @@
     },
     {
       "outlet": "여수MBC",
-      "articles": 120,
+      "articles": 121,
       "classified": 0,
-      "activeDays": 53,
+      "activeDays": 54,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10937,15 +11022,22 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 64
     },
     {
       "outlet": "연합뉴스TV",
-      "articles": 6,
+      "articles": 7,
       "classified": 0,
-      "activeDays": 5,
+      "activeDays": 6,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -10988,6 +11080,13 @@
         },
         {
           "date": "2026-10-29",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -12741,9 +12840,9 @@
     },
     {
       "outlet": "kpinews.kr",
-      "articles": 12,
+      "articles": 13,
       "classified": 0,
-      "activeDays": 10,
+      "activeDays": 11,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -12821,6 +12920,13 @@
         },
         {
           "date": "2026-11-19",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -13728,9 +13834,9 @@
     },
     {
       "outlet": "newspim.com",
-      "articles": 17,
+      "articles": 18,
       "classified": 0,
-      "activeDays": 14,
+      "activeDays": 15,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -13836,6 +13942,13 @@
         },
         {
           "date": "2026-11-19",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -15385,9 +15498,9 @@
     },
     {
       "outlet": "thefairnews.co.kr",
-      "articles": 29,
+      "articles": 30,
       "classified": 0,
-      "activeDays": 28,
+      "activeDays": 29,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -15591,6 +15704,13 @@
         },
         {
           "date": "2026-12-23",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -16174,9 +16294,9 @@
     },
     {
       "outlet": "ekn.kr",
-      "articles": 11,
+      "articles": 12,
       "classified": 0,
-      "activeDays": 11,
+      "activeDays": 12,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -16261,6 +16381,13 @@
         },
         {
           "date": "2026-11-20",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -16716,9 +16843,9 @@
     },
     {
       "outlet": "newsprime.co.kr",
-      "articles": 14,
+      "articles": 15,
       "classified": 0,
-      "activeDays": 12,
+      "activeDays": 13,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -16810,6 +16937,13 @@
         },
         {
           "date": "2026-12-16",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -17826,9 +17960,9 @@
     },
     {
       "outlet": "dongponews.net",
-      "articles": 1,
+      "articles": 2,
       "classified": 0,
-      "activeDays": 1,
+      "activeDays": 2,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -17843,6 +17977,13 @@
       "series": [
         {
           "date": "2026-09-15",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -23360,6 +23501,33 @@
       "series": [
         {
           "date": "2026-12-21",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        }
+      ],
+      "rank": null
+    },
+    {
+      "outlet": "swtvnews.com",
+      "articles": 1,
+      "classified": 0,
+      "activeDays": 1,
+      "watchdog": 0,
+      "cheerleader": 0,
+      "neutral": 0,
+      "duplicated": 0,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0,
+      "autonomy_score": null,
+      "sufficient_sample": false,
+      "trend": null,
+      "series": [
+        {
+          "date": "2026-12-30",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
