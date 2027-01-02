@@ -6,10 +6,10 @@
   },
   "window": {
     "from": "2026-09-10",
-    "to": "2026-12-31",
-    "days": 108
+    "to": "2027-01-01",
+    "days": 109
   },
-  "generatedAt": "2027-01-01T10:50:45.376848+09:00",
+  "generatedAt": "2027-01-02T10:50:52.345183+09:00",
   "params": {
     "duplication_threshold": 0.7,
     "prior_weight": 10.0,
@@ -19,7 +19,7 @@
   "hasClassification": true,
   "classifiedArticles": 105,
   "totals": {
-    "articles": 3467,
+    "articles": 3473,
     "watchdog_rate": 23.8,
     "cheerleader_rate": 47.6,
     "neutral_rate": 28.6,
@@ -885,6 +885,14 @@
     {
       "date": "2026-12-31",
       "articles": 29,
+      "watchdog_rate": null,
+      "cheerleader_rate": null,
+      "neutral_rate": null,
+      "duplication_rate": 0.0
+    },
+    {
+      "date": "2027-01-01",
+      "articles": 6,
       "watchdog_rate": null,
       "cheerleader_rate": null,
       "neutral_rate": null,
@@ -1802,9 +1810,9 @@
     },
     {
       "outlet": "전남일보",
-      "articles": 105,
+      "articles": 106,
       "classified": 0,
-      "activeDays": 55,
+      "activeDays": 56,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -2197,6 +2205,13 @@
         },
         {
           "date": "2026-12-31",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2027-01-01",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
@@ -6146,9 +6161,9 @@
     },
     {
       "outlet": "뉴시스",
-      "articles": 137,
+      "articles": 138,
       "classified": 0,
-      "activeDays": 52,
+      "activeDays": 53,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -6524,6 +6539,13 @@
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
+        },
+        {
+          "date": "2027-01-01",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
         }
       ],
       "rank": 34
@@ -6864,9 +6886,9 @@
     },
     {
       "outlet": "서울신문",
-      "articles": 61,
+      "articles": 64,
       "classified": 0,
-      "activeDays": 38,
+      "activeDays": 39,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -7141,6 +7163,13 @@
         {
           "date": "2026-12-18",
           "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2027-01-01",
+          "articles": 3,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
           "autonomy_score": null
@@ -10750,9 +10779,9 @@
     },
     {
       "outlet": "여수MBC",
-      "articles": 122,
+      "articles": 123,
       "classified": 0,
-      "activeDays": 55,
+      "activeDays": 56,
       "watchdog": 0,
       "cheerleader": 0,
       "neutral": 0,
@@ -11145,6 +11174,13 @@
         },
         {
           "date": "2026-12-31",
+          "articles": 1,
+          "duplication_rate": 0.0,
+          "watchdog_rate": null,
+          "autonomy_score": null
+        },
+        {
+          "date": "2027-01-01",
           "articles": 1,
           "duplication_rate": 0.0,
           "watchdog_rate": null,
